@@ -1,0 +1,10 @@
+__pycache__/
+# keep private recordings and transcripts out of Git
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.wav.txt
+*.mp3.txt
+*.m4a.txt
+*.mp4.txt
